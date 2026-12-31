@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-obsidian: #05070E;
+  --color-midnight: #0B1224;
+  --color-champagne: #E6C27A;
+  --color-amber-warm: #F5D693;
+  --color-rose-winter: #D9A7A0;
+  --color-frost: #E6EBF5;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #05070E;
+  --bg-midnight: #0B1224;
+  --gold: #E6C27A;
+  --gold-warm: #F5D693;
+  --rose: #D9A7A0;
+  --frost: #E6EBF5;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #05070E;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: #05070E;
+  color: #E6EBF5;
+  overflow-x: hidden;
+  min-height: 100svh;
+  letter-spacing: 0.01em;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-body {
+  font-family: var(--font-serif);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-ui {
+  font-family: var(--font-sans);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smoked dark glass panel without heavy GPU-stalling blur over WebGL */
+.glass-rooftop {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 18, 36, 0.78) 0%,
+    rgba(5, 7, 14, 0.88) 100%
+  );
+  border: 1px solid rgba(230, 194, 122, 0.2);
+}
+
+/* Cream linen letter texture using pure inline SVG noise */
+.linen-paper {
+  background-color: #f6efe2;
+  background-image:
+    radial-gradient(rgba(160, 125, 72, 0.08) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 250, 240, 0.92) 0%, rgba(242, 231, 211, 0.96) 100%);
+  background-size: 22px 22px, 100% 100%;
+  color: #1c1814;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1px rgba(182, 141, 74, 0.35),
+    inset 0 0 40px rgba(173, 134, 72, 0.08);
+}
+
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(230, 194, 122, 0.45) 50%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle gold gradient text */
+.text-champagne-gradient {
+  background: linear-gradient(135deg, #f9e6b8 0%, #e6c27a 48%, #d9a7a0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Visible keyboard focus rings */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #E6C27A;
+  outline-offset: 2px;
+}
